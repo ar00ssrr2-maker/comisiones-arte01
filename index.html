@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Commission Hub</title>
+    <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+    <header>
+        <h1>Comisiones de Arte</h1>
+        <p>Solicita una pieza personalizada</p>
+    </header>
+
+    <main>
+        <section id="orden">
+            <h2>Levantar Pedido</h2>
+            <form id="commision">
+                <input type="texto" id="clientName" placeholder="Tu nombre o @User" required>
+                
+                <select id="artType" required>
+                    <option value="50">Boceto - $50</option>
+                    <option value="100">Color Base - $100</option>
+                    <option value="150">Renderizado Completo - $150</option>
+                </select>
+
+                <textarea id="description" placeholder="Describe tu personaje o idea..." required></textarea>
+                
+                <div class="display">
+                    Total Estimado: <span id="total">$50</span>
+                </div>
+
+                <button type="submit">Enviar Pedido</button>
+            </form>
+        </section>
+
+        <section id="status-board">
+            <h2>Estado de Pedidos</h2>
+            <div id="ordersContainer">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
